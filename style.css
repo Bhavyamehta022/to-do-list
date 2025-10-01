@@ -1,0 +1,121 @@
+body {
+  text-align: center;
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center;
+  height: 100vh;
+}
+.main {
+  width: 600px;
+  height: 80vh;
+  box-shadow: 0 0 40px rgb(124, 61, 17);
+  justify-content: center;
+  align-items: center;
+  background-color: antiquewhite;
+  border-radius: 10px;
+  border: 2px solid chocolate;
+}
+h1 {
+  font-size: 60px;
+}
+#addTask {
+  font-size: 20px;
+  padding: 10px;
+  border-radius: 10px;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin: 10px;
+}
+
+#addButton {
+  font-size: 15px;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: rgb(41, 29, 13);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+#taskValue {
+  font-size: 15px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid chocolate;
+  width: 400px;
+}
+#addButton:hover {
+  background-color: chocolate;
+  color: black;
+}
+#taksList {
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  border-radius: 10px;
+  margin: 10px;
+  padding: 10px;
+  align-items: center;
+  margin: auto;
+}
+
+#taskList ul {
+  list-style: none;
+}
+
+#taskList li {
+  color: white;
+  width: 500px;
+  border-radius: 10px;
+  background-color: chocolate;
+  margin: 10px;
+  height: 40px;
+  padding: 10px 0 0 0;
+  font-size: 20px;
+}
+#taskList li button {
+  float: right;
+  margin-right: 10px;
+  background-color: rgb(41, 29, 13);
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 10px;
+  padding: 10px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+#taskList li button:hover {
+  background-color: rgb(246, 199, 199);
+  color: black;
+}
+#taskList li input {
+  float: left;
+}
+#taskList li span {
+  float: left;
+}
+input[type="checkbox"] {
+  appearance: none;
+  border: 2px solid rgb(229, 221, 221);
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  cursor: pointer;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+input[type="checkbox"]:checked {
+  background-color: green;
+  border-color: green;
+}
+input[type="checkbox"]:checked::after {
+  content: "✔";
+  color: white;
+  font-size: 12px;
+  padding-right: 10px;
+  margin-right: 10px;
+  transform: translate(-50%, -50%);
+}
